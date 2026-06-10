@@ -1,0 +1,2 @@
+﻿status,provider,start_date,end_date,error
+error,em,2026-03-03,2026-06-03,"akshare request failed after 3 attempts: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
